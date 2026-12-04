@@ -1,5 +1,5 @@
 //Taingale pattern using function
-public class traingale {
+public class rectangle {
 }
 class patterns{
     public static void main(String[] args) {
